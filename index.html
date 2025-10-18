@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>个人简历</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: "Microsoft YaHei", Arial, sans-serif;
+            background-color: white;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        .resume-container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: white;
+        }
+
+        .header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            margin-bottom: 30px;
+        }
+
+        .personal-info {
+            flex: 1;
+        }
+
+        .photo {
+            width: 120px;
+            height: 150px;
+            background-color: #f0f0f0;
+            border: 1px solid #ddd;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #999;
+            font-size: 12px;
+            margin-top: 0;
+            align-self: flex-start;
+        }
+
+        .photo img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .section {
+            margin-bottom: 25px;
+        }
+
+        .section-title {
+            color: #1e3a8a;
+            font-size: 18px;
+            font-weight: bold;
+            margin-bottom: 15px;
+            padding-bottom: 5px;
+            border-bottom: 2px solid #1e3a8a;
+        }
+
+        .info-item {
+            margin-bottom: 8px;
+            font-size: 14px;
+        }
+
+        .info-label {
+            font-weight: bold;
+            display: inline-block;
+            width: 80px;
+        }
+
+        .education-item {
+            margin-bottom: 15px;
+        }
+
+        .university {
+            font-weight: bold;
+            font-size: 16px;
+            margin-bottom: 5px;
+        }
+
+        .major {
+            font-size: 14px;
+            margin-bottom: 3px;
+        }
+
+        .gpa {
+            font-size: 14px;
+            color: #666;
+        }
+
+        .certificates {
+            font-size: 14px;
+            color: #666;
+        }
+
+        .experience-item {
+            margin-bottom: 20px;
+        }
+
+        .experience-title {
+            font-weight: bold;
+            font-size: 15px;
+            margin-bottom: 8px;
+        }
+
+        .experience-role {
+            font-size: 14px;
+            color: #666;
+            margin-bottom: 5px;
+        }
+
+        .experience-dates {
+            font-size: 13px;
+            color: #888;
+            margin-bottom: 8px;
+        }
+
+        .experience-description {
+            font-size: 14px;
+            line-height: 1.5;
+        }
+
+        .skills-list {
+            font-size: 14px;
+            line-height: 1.8;
+        }
+
+        .self-evaluation {
+            font-size: 14px;
+            line-height: 1.6;
+        }
+    </style>
+</head>
+<body>
+    <div class="resume-container">
+        <!-- 个人信息部分 -->
+        <div class="header">
+            <div class="personal-info">
+                <div class="section">
+                  <br>
+                    <div class="info-item">
+                        <span class="info-label">出生日期：</span>2004.10
+                    </div>
+                    <div class="info-item">
+                        <span class="info-label">现居地址：</span>福建厦门
+                    </div>
+                    <div class="info-item">
+                        <span class="info-label">邮箱：</span>1824974514@gq.com
+                    </div>
+                </div>
+            </div>
+            <div class="photo">
+              <img src="images/image.png" alt="照片">
+            </div>
+        </div>
+
+        <!-- 教育背景 -->
+        <div class="section">
+            <div class="section-title">教育背景</div>
+            <div class="education-item">
+                <div class="university">华侨大学</div>
+                <div class="major">智能制造工程 - 本科</div>
+                <div class="gpa">GPA: 4.02/5 (专业排名前19%)</div>
+                <div class="certificates">证书：CET-6、CET-4</div>
+            </div>
+        </div>
+
+        <!-- 校园经历 -->
+        <div class="section">
+            <div class="section-title">校园经历</div>
+            <div class="experience-item">
+                <div class="experience-title">2022.9-2023.9 科技创新协会联络部部长</div>
+                <div class="experience-description">
+                    负责协助组织2次科技竞赛活动，完成活动收集和策划提案，收集相关宣传文章材料。在干部考核中获得良好评价，具备良好的团队合作和沟通能力。
+                </div>
+            </div>
+            <div class="experience-item">
+                <div class="experience-title">2022.9-2023.9 班级生活委员</div>
+                <div class="experience-description">
+                    负责管理班费，记录收支情况，整理数据，锻炼数据收集能力。关心同学，解决问题，增强团队合作和支持能力。
+                </div>
+            </div>
+        </div>
+
+        <!-- 社会实践 -->
+        <div class="section">
+            <div class="section-title">社会实践</div>
+            <div class="experience-item">
+                <div class="experience-title">寻城经济社会实践</div>
+                <div class="experience-role">项目负责人</div>
+                <div class="experience-dates">2024.08-2024.09</div>
+                <div class="experience-description">
+                    负责制定实践内容大纲，联系寻浦村村委会，合理安排成员任务，完成前期策划。实践期间与成员协作，灵活调整计划，收集实践材料（数据），锻炼组织协调和数据收集能力。
+                </div>
+            </div>
+            <div class="experience-item">
+                <div class="experience-title">深圳校企夏令营</div>
+                <div class="experience-role">项目成员</div>
+                <div class="experience-dates">2023.07-2023.08</div>
+                <div class="experience-description">
+                    负责记录小组活动，摄影，参与活动调研。参观机电行业校友企业（如爱尔泰），了解企业工作内容，对机电领域有了一定认识，在记录工作中提高信息处理能力，熟练使用办公软件。
+                </div>
+            </div>
+            <div class="experience-item">
+                <div class="experience-title">参与志愿活动</div>
+                <div class="experience-description">
+                    参与运动会礼仪、社区比赛、厦门外贸会等志愿工作，具备良好的团队合作和沟通能力。
+                </div>
+            </div>
+        </div>
+
+        <!-- 个人技能 -->
+        <div class="section">
+            <div class="section-title">个人技能</div>
+            <div class="skills-list">
+                <div><strong>MS Office：</strong>熟练使用Excel、Word、PowerPoint。</div>
+                <div><strong>设计：</strong>能够使用SolidWorks、Creo、AutoCAD进行绘图建模。</div>
+                <div><strong>编程：</strong>掌握Python基础，能够处理数据。</div>
+                <div><strong>语言：</strong>英语CET-6，具备良好的读写能力，能够阅读技术文档和撰写邮件。</div>
+            </div>
+        </div>
+
+        <!-- 自我评价 -->
+        <div class="section">
+            <div class="section-title">自我评价</div>
+            <div class="self-evaluation">
+                参与项目和活动，具备数据收集、团队合作、任务协调能力。适应能力强，学习能力强，性格开朗。
+            </div>
+        </div>
+    </div>
+</body>
+</html>
